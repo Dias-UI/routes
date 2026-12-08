@@ -1,0 +1,57 @@
+# Controlled ONNX Runtime Web replacement
+
+ORT v1.23.2 a83fc4d58cb48eb68890dd689f94f28288cf2278 (MIT); JS wrapper separately pinned to npm onnxruntime-web 1.23.2 by package-lock.json. Build uses Emscripten 4.0.8, emsdk gitlink 419021fa040428bc69ef1559b325addb8e10211f; compiler source pins in emscripten-release-DEPS. The app configures one inference thread, without assuming SharedArrayBuffer on the phone. The source ZIP contains these build inputs, trace evidence, and notices; its planned anonymous location is ../routes-source/routes-detector-20261208/source.zip relative to Routes. Eigen MPL-covered files are available in vendor/ort-source/cmake-dependency-sources.tar.gz under eigen3-src; this grants no rights beyond the included terms. ORT aggregate notices are retained alongside dependency and toolchain license files. The map, why-extract trace and compile commands provide archive-member and header-only attribution evidence. Linked archives extracted by wasm-ld:
+
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc++-mt.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc++abi-mt.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc-mt.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libcompiler_rt-mt.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libdlmalloc-mt.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libhtml5.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libnoexit.a
+- /tmp/ort/cmake/external/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libstubs.a
+- _deps/abseil_cpp-build/absl/base/libabsl_base.a
+- _deps/abseil_cpp-build/absl/base/libabsl_malloc_internal.a
+- _deps/abseil_cpp-build/absl/base/libabsl_raw_logging_internal.a
+- _deps/abseil_cpp-build/absl/base/libabsl_spinlock_wait.a
+- _deps/abseil_cpp-build/absl/base/libabsl_strerror.a
+- _deps/abseil_cpp-build/absl/base/libabsl_throw_delegate.a
+- _deps/abseil_cpp-build/absl/container/libabsl_hashtablez_sampler.a
+- _deps/abseil_cpp-build/absl/container/libabsl_raw_hash_set.a
+- _deps/abseil_cpp-build/absl/debugging/libabsl_examine_stack.a
+- _deps/abseil_cpp-build/absl/debugging/libabsl_stacktrace.a
+- _deps/abseil_cpp-build/absl/debugging/libabsl_symbolize.a
+- _deps/abseil_cpp-build/absl/hash/libabsl_city.a
+- _deps/abseil_cpp-build/absl/hash/libabsl_hash.a
+- _deps/abseil_cpp-build/absl/hash/libabsl_low_level_hash.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_globals.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_format.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_globals.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_log_sink_set.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_message.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_nullguard.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_proto.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_internal_structured_proto.a
+- _deps/abseil_cpp-build/absl/log/libabsl_log_sink.a
+- _deps/abseil_cpp-build/absl/numeric/libabsl_int128.a
+- _deps/abseil_cpp-build/absl/strings/libabsl_str_format_internal.a
+- _deps/abseil_cpp-build/absl/strings/libabsl_strings.a
+- _deps/abseil_cpp-build/absl/strings/libabsl_strings_internal.a
+- _deps/abseil_cpp-build/absl/synchronization/libabsl_kernel_timeout_internal.a
+- _deps/abseil_cpp-build/absl/synchronization/libabsl_synchronization.a
+- _deps/abseil_cpp-build/absl/time/libabsl_time.a
+- _deps/abseil_cpp-build/absl/time/libabsl_time_zone.a
+- _deps/onnx-build/libonnx.a
+- _deps/onnx-build/libonnx_proto.a
+- _deps/protobuf-build/libprotobuf-lite.a
+- _deps/re2-build/libre2.a
+- libonnxruntime_common.a
+- libonnxruntime_flatbuffers.a
+- libonnxruntime_framework.a
+- libonnxruntime_graph.a
+- libonnxruntime_lora.a
+- libonnxruntime_mlas.a
+- libonnxruntime_optimizer.a
+- libonnxruntime_providers.a
+- libonnxruntime_session.a
+- libonnxruntime_util.a
