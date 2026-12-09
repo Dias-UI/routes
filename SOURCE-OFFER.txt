@@ -1,1 +1,1 @@
-Corresponding Source for this release (AGPL-3.0): ../routes-source/routes-detector-20261208-follow-up/source.zip (relative to Routes). Includes build instructions and third-party terms.
+Corresponding Source for this release (AGPL-3.0): https://github.com/dias-ui/routes-source/releases/download/routes-detector-20261209-auth-sends/source.zip. Includes build instructions and third-party terms.
